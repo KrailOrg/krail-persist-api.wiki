@@ -1,0 +1,50 @@
+
+# Change Log for krail-persist-api
+
+
+# [0.9.1.0.c73264e](https://github.com/davidsowerby/krail-persist-api/tree/0.9.1.0.c73264e) (2017-08-18)
+
+## Summary
+
+- Updated krail-i18n-api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated krail-i18n-api
+
+
+---
+---
+
+# [0.9.0.0.933bce7](https://github.com/davidsowerby/krail-persist-api/tree/0.9.0.0.933bce7) (2017-08-17)
+
+## Summary
+
+- Removed Javadoc references to external classes, as the were causing import failure
+- Initial extract from core
+- Initial commit
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed Javadoc references to external classes, as the were causing import failure
+
+
+---
+
+Initial extract from core
+
+
+---
+
+Initial commit
+
+---
+---
