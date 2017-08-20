@@ -2,6 +2,24 @@
 # Change Log for krail-persist-api
 
 
+# [0.11.0.0.3b07ca2](https://github.com/davidsowerby/krail-persist-api/tree/0.11.0.0.3b07ca2) (2017-08-19)
+
+## Summary
+
+- PersistenceInfo parameterised with key type
+
+
+## Issues closed
+   None
+
+## Detail
+
+PersistenceInfo parameterised with key type
+
+
+---
+---
+
 # [0.10.0.0.49135c3](https://github.com/davidsowerby/krail-persist-api/tree/0.10.0.0.49135c3) (2017-08-19)
 
 ## Summary
