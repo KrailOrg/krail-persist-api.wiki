@@ -2,6 +2,24 @@
 # Change Log for krail-persist-api
 
 
+# [0.12.0.0.3a10178](https://github.com/davidsowerby/krail-persist-api/tree/0.12.0.0.3a10178) (2017-08-20)
+
+## Summary
+
+- Reverted to original PersistenceInfo but moved to i18n-api to remove dependency on I18NKey
+
+
+## Issues closed
+   None
+
+## Detail
+
+Reverted to original PersistenceInfo but moved to i18n-api to remove dependency on I18NKey
+
+
+---
+---
+
 # [0.11.0.0.3b07ca2](https://github.com/davidsowerby/krail-persist-api/tree/0.11.0.0.3b07ca2) (2017-08-19)
 
 ## Summary
