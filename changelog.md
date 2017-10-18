@@ -2,6 +2,48 @@
 # Change Log for krail-persist-api
 
 
+# [0.13.0.1](https://github.com/davidsowerby/krail-persist-api/tree/) (2017-10-18)
+
+## Summary
+
+- Updated kaytee-plugin and Kotlin - corrected kaytee config
+- Updated kaytee-plugin and Kotlin
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated kaytee-plugin and Kotlin - corrected kaytee config
+
+
+---
+
+Updated kaytee-plugin and Kotlin
+
+
+---
+---
+
+# [0.13.0.0.86731eb](https://github.com/davidsowerby/krail-persist-api/tree/0.13.0.0.86731eb) (2017-08-21)
+
+## Summary
+
+- @InMemory added
+
+
+## Issues closed
+   None
+
+## Detail
+
+@InMemory added
+
+
+---
+---
+
 # [0.12.0.0.3a10178](https://github.com/davidsowerby/krail-persist-api/tree/0.12.0.0.3a10178) (2017-08-20)
 
 ## Summary
