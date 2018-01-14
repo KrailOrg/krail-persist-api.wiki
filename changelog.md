@@ -2,7 +2,27 @@
 # Change Log for krail-persist-api
 
 
-# [0.13.0.1](https://github.com/davidsowerby/krail-persist-api/tree/) (2017-10-18)
+# [0.14.0.0](https://github.com/davidsowerby/krail-persist-api/tree/) (2018-01-14)
+
+## Summary
+
+- Removed VaadinContainerProvider, not required for Vaadin 8
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed VaadinContainerProvider, not required for Vaadin 8
+
+Removed Gradle dir from gitignore, Gradle to 4.4.1.  This also fixes a Kotlin build warning
+
+
+---
+---
+
+# [0.13.0.1](https://github.com/davidsowerby/krail-persist-api/tree/0.13.0.1) (2017-10-18)
 
 ## Summary
 
